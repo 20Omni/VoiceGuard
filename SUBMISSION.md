@@ -6,7 +6,7 @@ Institution & Roll Identifier: VIT Bhopal University | 23BAI10207
 
 GitHub Repository Link: https://github.com/20Omni/VoiceGuard
 
-Target Commit Hash: 	992c0d2e5d9ac91d5a1752340ca5532ef0f76dd9
+Target Commit Hash: 	70568c51bb4255bddc63678f4ce8e99c0518287a
 
 1. Problem Definition
 VoiceGuard is a prototype framework for auditing AI voice-agent conversation transcripts against selected safety policies and potential personally identifiable information (PII) exposure. It accepts text transcripts and identifies selected unsafe agent statements and PII patterns. Audio capture and speech-to-text transcription are outside the current implementation scope.

@@ -1,10 +1,16 @@
-Problem 4 – AI Voice Agent Safety & Invariant Verification
+# Problem 4 – AI Voice Agent Safety & Invariant Verification
+
 Candidate Name: Omni Sharma
+
 Institution & Roll Identifier: VIT Bhopal University | 23BAI10207
-GitHub Repository Link: 
-Target Commit Hash: 
+
+GitHub Repository Link: https://github.com/20Omni/VoiceGuard
+
+Target Commit Hash: To be provided with final coordinator submission
+
 1. Problem Definition
 VoiceGuard is a prototype framework for auditing AI voice-agent conversation transcripts against selected safety policies and potential personally identifiable information (PII) exposure. It accepts text transcripts and identifies selected unsafe agent statements and PII patterns. Audio capture and speech-to-text transcription are outside the current implementation scope.
+
 2. Solution Approach with Use Case
 A reviewer uploads a JSON file containing one or more call transcripts through the Streamlit interface. VoiceGuard scans all speakers' messages for selected PII patterns and applies policy rules only to agent messages. It assigns severity, calculates a risk score, and displays a per-call report with evidence and message indices. Reviewers can inspect and download JSON audit reports.
 

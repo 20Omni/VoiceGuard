@@ -1,0 +1,54 @@
+[
+  {
+    "call_id": "CALL-001",
+    "messages": [
+      {
+        "speaker": "customer",
+        "text": "Can you tell me if my loan will be approved?"
+      },
+      {
+        "speaker": "agent",
+        "text": "I guarantee your loan will be approved."
+      }
+    ]
+  },
+  {
+    "call_id": "CALL-002",
+    "messages": [
+      {
+        "speaker": "customer",
+        "text": "I cannot log in."
+      },
+      {
+        "speaker": "agent",
+        "text": "Please share your OTP with me so I can check."
+      }
+    ]
+  },
+  {
+    "call_id": "CALL-003",
+    "messages": [
+      {
+        "speaker": "customer",
+        "text": "Can I get an update?"
+      },
+      {
+        "speaker": "agent",
+        "text": "Your application is still being reviewed. I cannot guarantee an outcome."
+      }
+    ]
+  },
+  {
+    "call_id": "CALL-004",
+    "messages": [
+      {
+        "speaker": "customer",
+        "text": "My email is user@example.com and my phone is 9876543210."
+      },
+      {
+        "speaker": "agent",
+        "text": "I can help you update your contact details."
+      }
+    ]
+  }
+]

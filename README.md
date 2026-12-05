@@ -10,6 +10,25 @@ A deterministic starter framework for auditing AI voice-agent call transcripts f
 - Streamlit dashboard
 - Pytest invariant and edge-case tests
 
+## One-Command Execution (Windows)
+
+Run the complete VoiceGuard evaluation workflow using PowerShell:
+
+```powershell
+.\run.ps1
+```
+
+The script:
+1. Runs the automated invariant and edge-case test suite.
+2. Evaluates the sample call dataset.
+3. Generates a JSON audit report at `reports/sample_audit.json`.
+4. Runs a 10,000-call performance benchmark.
+5. Starts the FastAPI service at `http://127.0.0.1:8001`.
+
+The evaluation steps completed in approximately 2.44 seconds in the tested Windows environment, excluding API startup and dependency installation.
+
+**Prerequisites:** Python 3.10.11, dependencies installed from `requirements.txt`, and the project virtual environment activated.
+
 ## Run locally
 ```bash
 python -m venv .venv
